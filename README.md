@@ -6,11 +6,12 @@
 
 这是一个专门用于**将传统 uni-app / uni-app x VDOM 模式项目迁移到蒸汽模式（Vapor Mode）**的 Agent Skill。它为 AI 编程助手提供标准化的迁移工作流、版本基线、硬约束规则、高频坑速查表和逐项检查清单。
 
-事实核验日期：2026-12-14，来源为 DCloud 官方文档 [app-vapor.html](https://doc.dcloud.net.cn/uni-app-x/app-vapor.html)。蒸汽模式版本迭代较快，使用前建议对照官方文档复核版本号。
+事实核验日期：2026-12-16，来源为 DCloud 官方文档 [app-vapor.html](https://doc.dcloud.net.cn/uni-app-x/app-vapor.html) 与 [uniapptox.html（uni-app 升 uni-app x 指南）](https://doc.dcloud.net.cn/uni-app-x/uniapptox.html)。蒸汽模式版本迭代较快，使用前建议对照官方文档复核版本号。
 
 ## 核心特性
 
 - **官方口径版本基线**：各平台 HBuilderX 最低版本、最低 OS、字节码/wgt 热更新/`compilerRuleVersion` 兼容规则。
+- **对齐官方 14 步的分阶段工作流**：源端预改造 → 组合式改造 → 构造 uni-app x 工程 → 二次适配 → 原生插件/UTS → 脚本语言与模式切换 → 验收，每阶段给出可执行动作。
 - **官方推荐的迁移顺序**：先在 VDOM 模式下完成选择器、样式隔离 2.0、原生 API、选项式四项预改造，再切蒸汽模式。
 - **蒸汽模式行为变化清单**：布尔属性默认值翻转、list-view 复用规则、swiper 默认高度、样式隔离 2.0 等切完才暴露的坑。
 - **高频坑速查表**：症状 → 原因 → 处理，便于 AI 快速定位。
