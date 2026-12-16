@@ -135,6 +135,5 @@ metadata:
 
 ## 提示
 
-- 优先使用 DCloud 官方 AI 工具 **uni-agent**（内置 VDOM→蒸汽升级 skill），对 uni-app x 规则最熟悉。
 - VDOM 模式下 uts 编写的页面可通过 uts2js 运行在蒸汽模式，不必强转 js。
 - 详细逐项核对用 `references/migration-checklist.md`；坑位细节与实测边界见 `references/vapor-pitfalls.md`。
